@@ -1,0 +1,47 @@
+{
+  "name": "omnicalc-3d",
+  "version": "1.0.0",
+  "private": true,
+  "description": "OmniCalc 3D – Universal Computational Platform",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:py": "python -m pytest tests/python -v",
+    "api:dev": "python -m uvicorn api.index:app --reload --port 8000"
+  },
+  "dependencies": {
+    "next": "^15.3.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "framer-motion": "^12.6.0",
+    "lucide-react": "^0.487.0",
+    "mathjs": "^14.4.0",
+    "katex": "^0.16.21",
+    "three": "^0.175.0",
+    "@react-three/fiber": "^9.1.0",
+    "@react-three/drei": "^10.0.0",
+    "plotly.js-dist-min": "^3.0.1",
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^3.1.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.0",
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/katex": "^0.16.7",
+    "@types/three": "^0.175.0",
+    "tailwindcss": "^4.1.0",
+    "@tailwindcss/postcss": "^4.1.0",
+    "postcss": "^8.5.0",
+    "vitest": "^3.1.0",
+    "@testing-library/react": "^16.3.0",
+    "@testing-library/jest-dom": "^6.6.0",
+    "jsdom": "^26.0.0"
+  }
+}
